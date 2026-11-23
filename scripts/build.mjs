@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 打包 autojs6-dev 自身.
+ * 打包 vite-plugin-autojs6 自身.
  *
  * 产物:
  *   dist/plugin/index.js    插件 (ESM, 给 vite.config 用)
@@ -17,7 +17,7 @@ const ROOT = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
 const DIST = path.join(ROOT, "dist");
 const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, "package.json"), "utf8"));
 
-/** 让 `import ... from 'autojs6-dev'` 顺带带上 AutoJs6 的全局类型提示 */
+/** 让 `import ... from 'vite-plugin-autojs6'` 顺带带上 AutoJs6 的全局类型提示 */
 const REFERENCE = '/// <reference types="@sm003/autojs6-dts" />';
 
 main().catch((error) => {
@@ -110,7 +110,7 @@ function ensureReference(file) {
 }
 
 function report() {
-  console.log(`\n\x1b[36m[autojs6-dev]\x1b[0m v${pkg.version} 构建完成`);
+  console.log(`\n\x1b[36m[vite-plugin-autojs6]\x1b[0m v${pkg.version} 构建完成`);
 
   for (const file of ["plugin/index.js", "plugin/index.cjs"]) {
     const full = path.join(DIST, file);

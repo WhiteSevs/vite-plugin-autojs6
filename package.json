@@ -1,7 +1,8 @@
 {
-  "name": "autojs6-dev",
+  "name": "vite-plugin-autojs6",
   "version": "0.1.0",
   "type": "module",
+  "homepage": "https://github.com/WhiteSevs/vite-plugin-autojs6",
   "description": "AutoJs6 的 Vite 构建插件: TypeScript + ESM → 单文件脚本, 类型提示来自 @sm003/autojs6-dts",
   "keywords": [
     "autojs",
@@ -35,7 +36,7 @@
     "!template/pnpm-workspace.yaml"
   ],
   "bin": {
-    "autojs6-dev": "./bin/create.mjs"
+    "vite-plugin-autojs6": "./bin/create.mjs"
   },
   "scripts": {
     "build": "oxfmt && node scripts/build.mjs",

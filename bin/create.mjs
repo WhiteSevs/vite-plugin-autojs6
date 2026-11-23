@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 /**
- * 用 autojs6-dev 的模板创建一个新项目.
+ * 用 vite-plugin-autojs6 的模板创建一个新项目.
  *
- *   npx autojs6-dev my-app
- *   npx autojs6-dev my-app --install
- *   npx autojs6-dev create my-app --ui ...
+ *   npx vite-plugin-autojs6 my-app
+ *   npx vite-plugin-autojs6 my-app --install
+ *   npx vite-plugin-autojs6 create my-app --ui ...
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -34,8 +34,8 @@ const FALLBACK_GITIGNORE = ["node_modules/", "dist/", ".tmp/", "*.log", ".DS_Sto
 const USAGE = `
 创建一个新的 AutoJs6 脚本项目
 
-  用法   npx autojs6-dev <目录名> [选项]
-         npx autojs6-dev create <目录名> [选项]
+  用法   npx vite-plugin-autojs6 <目录名> [选项]
+         npx vite-plugin-autojs6 create <目录名> [选项]
 
   选项
     --install    创建后自动执行 npm install
@@ -43,8 +43,8 @@ const USAGE = `
     -h, --help   显示帮助
 
   示例
-    npx autojs6-dev my-app
-    npx autojs6-dev create my-app --install
+    npx vite-plugin-autojs6 my-app
+    npx vite-plugin-autojs6 create my-app --install
 `.trim();
 
 // ---------------------------------------------------------------- 参数解析
@@ -208,10 +208,10 @@ function rewrite(relPath, content) {
     const pkg = JSON.parse(content);
     pkg.name = packageName;
     pkg.version = "0.1.0";
-    pkg.description = `${title} — AutoJs6 脚本 (autojs6-dev + Vite + TypeScript)`;
+    pkg.description = `${title} — AutoJs6 脚本 (vite-plugin-autojs6 + Vite + TypeScript)`;
     pkg.private = true;
     pkg.devDependencies = pkg.devDependencies || {};
-    pkg.devDependencies["autojs6-dev"] = `^${SELF.version}`;
+    pkg.devDependencies["vite-plugin-autojs6"] = `^${SELF.version}`;
     return `${JSON.stringify(pkg, null, 2)}\n`;
   }
 

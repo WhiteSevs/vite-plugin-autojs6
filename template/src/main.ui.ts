@@ -2,7 +2,7 @@
  * UI 模式入口 (npm run dev:ui / npm run build:ui).
  *
  * 注意:
- * - 产物首行的 `"ui";` 指令由 autojs6-dev 插件写入, 源码里不要手写;
+ * - 产物首行的 `"ui";` 指令由 vite-plugin-autojs6 插件写入, 源码里不要手写;
  * - `ui` 是 AutoJs6 的全局对象, 直接使用即可.
  */
 ui.layoutFile("res/layout/main.xml");

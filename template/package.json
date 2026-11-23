@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "AutoJs6 脚本项目 (autojs6-dev + Vite + TypeScript)",
+  "description": "AutoJs6 脚本项目 (vite-plugin-autojs6 + Vite + TypeScript)",
   "scripts": {
     "dev": "vite build --watch --mode development",
     "dev:ui": "vite build --watch --mode development-ui",
@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@sm003/autojs6-dts": "^4.87.0",
-    "autojs6-dev": "file:..",
+    "vite-plugin-autojs6": "file:..",
     "oxfmt": "^0.77.0",
     "oxlint": "^1.92.0",
     "typescript": "^5.9.3",

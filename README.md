@@ -1,4 +1,4 @@
-# autojs6-dev
+# vite-plugin-autojs6
 
 用 TypeScript 写 [AutoJs6](https://github.com/SuperMonster003/AutoJs6) 脚本的 **Vite 构建插件**.
 
@@ -8,7 +8,7 @@
 代码提示与类型检查来自官方声明文件 [`@sm003/autojs6-dts`](https://github.com/SuperMonster003/AutoJs6-TypeScript-Declarations) (已随本包安装).
 
 ```bash
-npm i -D autojs6-dev vite typescript
+npm i -D vite-plugin-autojs6 vite typescript
 ```
 
 ---
@@ -19,7 +19,7 @@ npm i -D autojs6-dev vite typescript
 
 ```ts
 import { defineConfig } from "vite";
-import { autojs6 } from "autojs6-dev";
+import { autojs6 } from "vite-plugin-autojs6";
 
 export default defineConfig(({ mode }) => ({
   appType: "custom",
@@ -77,7 +77,7 @@ npx vite build --watch --mode development
 
 `dist/` 目录 (含 `main.js` / `project.json` / `res`) 就是完整的 AutoJs6 项目, 直接部署到手机即可运行.
 
-> 懒得手动搭? `npx autojs6-dev my-app --install` 会生成上面这套结构 (含 `src/main.ui.ts`、`project.json`、布局文件、tsconfig).
+> 懒得手动搭? `npx vite-plugin-autojs6 my-app --install` 会生成上面这套结构 (含 `src/main.ui.ts`、`project.json`、布局文件、tsconfig).
 
 ---
 
@@ -211,9 +211,9 @@ log("hi");
 ## 脚手架 CLI
 
 ```bash
-npx autojs6-dev my-app              # 生成项目
-npx autojs6-dev my-app --install    # 生成并安装依赖
-npx autojs6-dev my-app --force      # 目标目录非空也继续
+npx vite-plugin-autojs6 my-app              # 生成项目
+npx vite-plugin-autojs6 my-app --install    # 生成并安装依赖
+npx vite-plugin-autojs6 my-app --force      # 目标目录非空也继续
 ```
 
 生成的项目:

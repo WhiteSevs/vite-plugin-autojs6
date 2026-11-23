@@ -1,6 +1,6 @@
 import { fileURLToPath, URL } from "node:url";
 import { defineConfig } from "vite";
-import { autojs6 } from "autojs6-dev";
+import { autojs6 } from "vite-plugin-autojs6";
 
 /**
  * 通过 `--mode` 控制产物形态:

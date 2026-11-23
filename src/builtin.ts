@@ -77,7 +77,7 @@ export function isIdentifier(name: string): boolean {
  *
  * 注意: 只支持默认导入 (`import ui from 'ui'`). 具名导入
  * (`import { launch } from 'app'`) 无法在编译期枚举出真实的键,
- * 需要具名 API 请使用 `autojs6-dev` 提供的运行时.
+ * 需要具名 API 请使用 `vite-plugin-autojs6` 提供的运行时.
  */
 export function builtinModuleCode(name: string): string {
   const fallback = `require(${JSON.stringify(name)})`;

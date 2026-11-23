@@ -1,5 +1,5 @@
 /**
- * autojs6-dev
+ * vite-plugin-autojs6
  *
  * AutoJs6 的 Vite 构建插件: 把 TypeScript + ESM 源码打成 AutoJs6 可直接执行的单文件脚本.
  *

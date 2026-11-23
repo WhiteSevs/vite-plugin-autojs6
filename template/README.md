@@ -2,7 +2,7 @@
 
 用 TypeScript 写 [AutoJs6](https://github.com/SuperMonster003/AutoJs6) 脚本, 由 Vite 打包成 AutoJs6 可以直接执行的 `main.js`.
 
-- 构建由 [`autojs6-dev`](https://www.npmjs.com/package/autojs6-dev) 的 Vite 插件完成: 单文件 CJS 产物、内置模块拦截、`"ui";` 注入、资源同步
+- 构建由 [`vite-plugin-autojs6`](https://www.npmjs.com/package/vite-plugin-autojs6) 的 Vite 插件完成: 单文件 CJS 产物、内置模块拦截、`"ui";` 注入、资源同步
 - 脚本里直接用 AutoJs6 的全局 API (`device` / `app` / `ocr` / `images` ...), 不用 import 任何 SDK
 - 代码提示来自官方声明文件 [`@sm003/autojs6-dts`](https://github.com/SuperMonster003/AutoJs6-TypeScript-Declarations)
 
