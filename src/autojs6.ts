@@ -5,8 +5,9 @@ import { DEFAULT_BUILTIN_MODULES, builtinModuleCode } from "./builtin";
 import { createDeployer, resolveDeploy } from "./deploy";
 import type { Deployer } from "./deploy";
 import type { AutoJs6Options } from "./options";
+import { name } from "./../package.json";
 
-const VIRTUAL_PREFIX = "\0autojs6:builtin:";
+const VIRTUAL_PREFIX = `\0${name}:builtin:`;
 
 const DEFAULT_ASSETS = ["project.json", "res", "images"];
 
@@ -48,7 +49,7 @@ export function autojs6(options: AutoJs6Options = {}): Plugin {
   let deployer: Deployer | null = null;
 
   return {
-    name: "vite-plugin-autojs6",
+    name: name,
     // 必须先于 vite:resolve 拦截内置模块名
     enforce: "pre",
 
@@ -181,7 +182,7 @@ export function autojs6(options: AutoJs6Options = {}): Plugin {
       const ui = uiMode ? " · UI 模式" : "";
 
       resolved.logger.info(
-        `\x1b[36m[autojs6]\x1b[0m ${tag} 产物 → ` +
+        `\x1b[36m[${name}]\x1b[0m ${tag} 产物 → ` +
           `${path.relative(root, path.join(outDirAbs, fileName))} (${kb} kB)${ui}` +
           (copied.length ? ` · 已同步 ${copied.join(", ")}` : "") +
           (deployHint ? ` · ${deployHint}` : ""),

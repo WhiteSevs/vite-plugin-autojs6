@@ -7,9 +7,9 @@
  *   dist/plugin/index.cjs   插件 (CJS, 兼容老配置)
  *   dist/plugin/*.d.ts      类型声明
  */
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
-import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { build } from "vite";
 
@@ -110,7 +110,7 @@ function ensureReference(file) {
 }
 
 function report() {
-  console.log(`\n\x1b[36m[vite-plugin-autojs6]\x1b[0m v${pkg.version} 构建完成`);
+  console.log(`\n\x1b[36m[${pkg.name}]\x1b[0m v${pkg.version} 构建完成`);
 
   for (const file of ["plugin/index.js", "plugin/index.cjs"]) {
     const full = path.join(DIST, file);

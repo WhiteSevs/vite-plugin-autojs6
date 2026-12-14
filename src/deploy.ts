@@ -2,6 +2,7 @@ import fs from "node:fs";
 import http from "node:http";
 import path from "node:path";
 import type { DeployOptions } from "./options";
+import { name } from "./../package.json";
 
 /**
  * 通过 AutoJs6 VSCode 扩展把产物目录同步到手机.
@@ -21,7 +22,7 @@ const COMMANDS = {
   run: "runProject"
 } as const;
 
-const TAG = "\x1b[36m[autojs6]\x1b[0m";
+const TAG = `\x1b[36m[${name}]\x1b[0m`;
 
 /** 规范化后的同步配置. */
 export interface DeploySettings {

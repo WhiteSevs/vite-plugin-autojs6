@@ -1,15 +1,13 @@
 {
   "name": "vite-plugin-autojs6",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "type": "module",
   "homepage": "https://github.com/WhiteSevs/vite-plugin-autojs6",
-  "description": "AutoJs6 的 Vite 构建插件: TypeScript + ESM → 单文件脚本, 类型提示来自 @sm003/autojs6-dts",
+  "description": "AutoJs6 的 Vite 构建插件: TypeScript + ESM → 单文件脚本",
   "keywords": [
     "autojs",
     "autojs6",
-    "vite",
     "vite-plugin",
-    "rhino",
     "typescript"
   ],
   "license": "MIT",
@@ -50,15 +48,15 @@
     "prepublishOnly": "npm run check"
   },
   "dependencies": {
-    "@sm003/autojs6-dts": "^4.87.0"
+    "@sm003/autojs6-dts": "^4.88.0"
   },
   "peerDependencies": {
     "vite": "^5.0.0 || ^6.0.0 || ^7.0.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.92.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^5.9.3",
     "vite": "^7.3.8"
   },
